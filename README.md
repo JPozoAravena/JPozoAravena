@@ -25,7 +25,7 @@ Ingeniero de software chileno. Construyo productos full-stack con TypeScript, IA
 
 **Stack:** TypeScript · Next.js · React · Angular · Node.js · NestJS · PostgreSQL · MongoDB · Redis · Docker · GitHub Actions · Terraform
 
-**Portafolio Web: ** https://portafolio-juan-pozo.netlify.app/
+**Portafolio Web:** https://portafolio-juan-pozo.netlify.app/
 
 **Actualmente construyendo:** un backoffice de operaciones y alertas antifraude (React) sobre Austral Ledger.
 
