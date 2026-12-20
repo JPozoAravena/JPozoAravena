@@ -8,6 +8,8 @@ Software Engineer from Chile building full-stack products with TypeScript, appli
 
 **Stack:** TypeScript · Next.js · React · Angular · Node.js · NestJS · PostgreSQL · MongoDB · Redis · Docker · GitHub Actions · Terraform
 
+**Web Portfolio:** https://portafolio-juan-pozo.netlify.app/
+
 **Currently building:** an operations & anti-fraud backoffice (React) on top of Austral Ledger.
 
 [LinkedIn](https://www.linkedin.com/in/juan-pozo-aravena-92b6b823a) · [digitalsolutionschile.cl](https://digitalsolutionschile.cl)
